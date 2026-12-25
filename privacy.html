@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy policy | GolpoPot Bangla Automation</title>
+<meta name="description" content="How GolpoPot Bangla Automation accesses, uses, stores and deletes data.">
+<style>
+:root{color-scheme:light;--ink:#172d27;--muted:#4d645a;--green:#145b42;--line:#d9e6dd;--paper:#fff;--bg:#f5f8f4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.7}
+a{color:var(--green);text-underline-offset:3px}a:focus-visible{outline:3px solid #b17922;outline-offset:4px}
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+.bar{max-width:960px;margin:auto;padding:18px 24px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{font-weight:750;color:var(--ink);text-decoration:none;letter-spacing:-.025em}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{font-size:14px;color:var(--muted)}nav a[aria-current]{font-weight:700;color:var(--green)}
+main{max-width:960px;margin:0 auto;padding:42px 24px 60px}.home{max-width:960px}.content{max-width:790px;margin:auto}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 16px}
+h2{font-size:1.25rem;margin:38px 0 10px;line-height:1.4}p{margin:12px 0}ul{padding-left:24px}li{margin:8px 0}
+.hero{background:#e8f0e7;padding:clamp(24px,6vw,52px);border-radius:18px;max-width:960px}
+.hero p{max-width:680px;color:var(--muted);font-size:1.08rem}
+.bn{color:var(--green);font-weight:650;font-size:1rem;letter-spacing:0;margin-bottom:13px}
+.btn{display:inline-block;text-decoration:none;background:var(--green);color:#fff;font-weight:650;padding:11px 18px;border-radius:8px;margin:12px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 32px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.tile h2{margin:0 0 8px;font-size:1.1rem}.tile p{margin:0;color:var(--muted)}
+.note{border-left:4px solid #719688;padding:12px 17px;background:#fff;margin:24px 0}
+.date{color:var(--muted);font-size:14px}.scope{word-break:break-word}
+footer{border-top:1px solid var(--line);background:#fff;color:var(--muted);font-size:14px}
+footer .bar{align-items:flex-start}
+@media(max-width:640px){.bar{padding:16px}.grid{grid-template-columns:1fr}.hero{border-radius:12px}main{padding:24px 16px 40px}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="index.html">GolpoPot Bangla Automation</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy policy</a><a href="terms.html">Terms of service</a></nav></div></header>
+<main><article class="content">
+<h1>Privacy policy</h1>
+<p class="date">Last updated: 25 December 2026</p>
+<p>GolpoPot Bangla Automation is an independently operated, single-channel automation tool. The owner can be reached at <a href="mailto:souravpersonal1899@gmail.com">souravpersonal1899@gmail.com</a>. This policy covers the application and its public information website.</p>
+<h2>1. Access and consent</h2>
+<p>The application uses YouTube API Services, including YouTube Data API v3 and YouTube Analytics API. It requests authorization only for the owner-operated GolpoPot Bangla channel. It does not ask for or store Google account passwords. Google controls the consent page. Read the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<ul>
+<li><strong>Read-only YouTube access:</strong> channel identifiers and metadata, upload playlists, recent video titles and publication state, and public video search results and public view counts. These let the application confirm the channel, identify duplicates and plan story topics.</li>
+<li><strong>Read-only YouTube Analytics access:</strong> available video-level views and average view percentage for the owner's channel. The workflow uses these for editorial planning, not to identify or track viewers.</li>
+<li><strong>YouTube upload access:</strong> allows the application to upload original videos and relevant metadata (title, description, tags and publication schedule), set thumbnails and check the upload result. The owner must explicitly authorize this operation and enable publication.</li>
+</ul>
+<p>The application does not request access to Gmail, Google Drive, viewers' individual histories, private messages or billing data.</p>
+<h2>2. How information is used</h2>
+<p>Information from YouTube is used to verify that the correct channel is connected, prevent duplicate publication, prepare original stories, choose broad editorial topics, and confirm scheduled or public publication. No promise of views, growth or virality is made. The application does not sell Google user data or use it for targeted advertising, surveillance, identity profiling or credit decisions.</p>
+<h2>3. Processing and sharing</h2>
+<p>The automation runs in a private GitHub repository using GitHub Actions. YouTube processes requests and uploaded videos. Google Gemini is used for story and voice generation and editorial review. The story generator receives original story material and broad editorial guidance, including the chosen topic or theme influenced by channel research. Raw YouTube Analytics rows, OAuth credentials and competitor video titles are not included in its story prompt. Information provided to these services is subject to their own applicable terms and privacy practices. Review <a href="https://policies.google.com/privacy">Google's privacy policy</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+<p>Non-public channel information and workflow outputs are intended only for the channel owner and persons the owner authorizes. Published videos and their public metadata are visible on YouTube according to the selected privacy setting. No Google OAuth credentials or private channel data are placed in the public information website.</p>
+<h2>4. Storage and retention</h2>
+<p>OAuth client credentials and refresh tokens are stored as a private GitHub Actions secret when setup succeeds. Fresh access tokens are obtained when required. The workflow does not expose those tokens on this website. Raw channel analytics and public search results are processed during a workflow run, rather than being written as full analytics or search exports.</p>
+<p>The current workflow is configured to retain generated video, thumbnail and related report artifacts for two days. The private repository also records generated titles and topics, uploaded video IDs, dates, themes and requested publication time to prevent duplicates; the supplied implementation limits the history to the most recent 500 entries. GitHub workflow logs and Git revision history may retain operational information for longer. The owner controls repository access and retention settings.</p>
+<p><strong>Production requirement:</strong> The current history limit is count-based, not a complete time-based deletion mechanism. Before automatic production publication is enabled, the owner must configure and verify appropriate API-data refresh or deletion procedures, including data present in workflow logs and repository history. API data subject to the 30-day retention rule must be refreshed or deleted within the applicable time limit; continued access must be rechecked where required. The application must not retain revoked authorized data indefinitely.</p>
+<h2>5. User choices and deletion</h2>
+<p>The channel owner may disable scheduled publication using the private workflow settings, revoke access in <a href="https://security.google.com/settings/security/permissions">Google Account security permissions</a>, and request deletion of application-held data by emailing <a href="mailto:souravpersonal1899@gmail.com?subject=GolpoPot%20Bangla%20data%20deletion">the owner</a>. Do not send passwords, OAuth tokens or API keys in your message.</p>
+<p>Data deletion requests are to be handled as soon as possible and within seven calendar days as required by the YouTube API Services developer policies. After revocation through Google settings or inability to refresh authorization, related API data must be deleted as soon as possible and within the applicable 30-day limit. These obligations include stored copies and logs where relevant. Deleting application-held data does not delete videos or other records on YouTube; the channel owner can manage those using YouTube Studio.</p>
+<h2>6. Website hosting and security</h2>
+<p>These static information pages contain no sign-in form, embedded video player, advertising or custom analytics scripts. This website does not set its own tracking cookies. GitHub Pages provides hosting and may collect connection information, such as IP addresses, for security. Links to Google, YouTube and GitHub open external services governed by their respective policies.</p>
+<p>Private credentials must remain private; access to the automation repository should be limited to authorized operators. The application is designed to stop publication if the OAuth channel identity does not match the configured channel.</p>
+<h2>7. Changes and questions</h2>
+<p>We will update this policy if the application's data handling changes. The owner must review and accept the applicable policy before granting permissions or enabling publication. For privacy questions, complaints or deletion requests, contact <a href="mailto:souravpersonal1899@gmail.com">souravpersonal1899@gmail.com</a>.</p>
+<p>Applicable documents: <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, <a href="https://developers.google.com/youtube/terms/developer-policies">YouTube API Services Developer Policies</a>, and <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>.</p>
+</article></main>
+<footer><div class="bar"><span>GolpoPot Bangla Automation · Independent channel-owner tool</span><nav aria-label="Footer navigation"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="mailto:souravpersonal1899@gmail.com">Contact</a></nav></div></footer>
+</body>
+</html>

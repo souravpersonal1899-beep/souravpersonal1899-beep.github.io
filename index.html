@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home | GolpoPot Bangla Automation</title>
+<meta name="description" content="An owner-operated Bengali animated story workflow for GolpoPot Bangla.">
+<style>
+:root{color-scheme:light;--ink:#172d27;--muted:#4d645a;--green:#145b42;--line:#d9e6dd;--paper:#fff;--bg:#f5f8f4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.7}
+a{color:var(--green);text-underline-offset:3px}a:focus-visible{outline:3px solid #b17922;outline-offset:4px}
+header{background:var(--paper);border-bottom:1px solid var(--line)}
+.bar{max-width:960px;margin:auto;padding:18px 24px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{font-weight:750;color:var(--ink);text-decoration:none;letter-spacing:-.025em}
+nav{display:flex;gap:20px;flex-wrap:wrap}nav a{font-size:14px;color:var(--muted)}nav a[aria-current]{font-weight:700;color:var(--green)}
+main{max-width:960px;margin:0 auto;padding:42px 24px 60px}.home{max-width:960px}.content{max-width:790px;margin:auto}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;letter-spacing:-.035em;margin:0 0 16px}
+h2{font-size:1.25rem;margin:38px 0 10px;line-height:1.4}p{margin:12px 0}ul{padding-left:24px}li{margin:8px 0}
+.hero{background:#e8f0e7;padding:clamp(24px,6vw,52px);border-radius:18px;max-width:960px}
+.hero p{max-width:680px;color:var(--muted);font-size:1.08rem}
+.bn{color:var(--green);font-weight:650;font-size:1rem;letter-spacing:0;margin-bottom:13px}
+.btn{display:inline-block;text-decoration:none;background:var(--green);color:#fff;font-weight:650;padding:11px 18px;border-radius:8px;margin:12px 0 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 32px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.tile h2{margin:0 0 8px;font-size:1.1rem}.tile p{margin:0;color:var(--muted)}
+.note{border-left:4px solid #719688;padding:12px 17px;background:#fff;margin:24px 0}
+.date{color:var(--muted);font-size:14px}.scope{word-break:break-word}
+footer{border-top:1px solid var(--line);background:#fff;color:var(--muted);font-size:14px}
+footer .bar{align-items:flex-start}
+@media(max-width:640px){.bar{padding:16px}.grid{grid-template-columns:1fr}.hero{border-radius:12px}main{padding:24px 16px 40px}nav{gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="index.html">GolpoPot Bangla Automation</a><nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></nav></div></header>
+<main><div class="home">
+<section class="hero">
+<div class="bn" lang="bn">গল্পপট বাংলা</div>
+<h1>GolpoPot Bangla Automation</h1>
+<p>An independent, owner-operated workflow for creating original Bengali animated stories and managing publication to the GolpoPot Bangla YouTube channel, with the channel owner's permission.</p>
+<p lang="bn">জীবনের বাস্তব অনুভূতি, সম্পর্ক ও মানবিক মূল্যবোধ নিয়ে মৌলিক, কাল্পনিক গল্প।</p>
+<a class="btn" href="https://www.youtube.com/channel/UCKQJDek46qYAnRwTe2pqvbQ">Visit the YouTube channel</a>
+</section>
+<h2>What the application does</h2>
+<div class="grid">
+<section class="tile"><h2>Story creation</h2><p>Develops original fictional Bengali scripts, voices, animation and thumbnails for a general adult audience.</p></section>
+<section class="tile"><h2>Channel research</h2><p>Reads authorized channel information and available YouTube Analytics, and checks relevant public search results for editorial planning.</p></section>
+<section class="tile"><h2>Publication</h2><p>Prepares video metadata and uploads only to the intended channel after the owner enables publication and validation succeeds.</p></section>
+</div>
+<h2>How to use it</h2>
+<p>The owner operates the application in a private GitHub Actions workflow. This public information site has no account sign-up, password entry or OAuth credential storage. The application requests authorization through Google's consent interface; the owner can disable scheduled publication and revoke permissions.</p>
+<p class="note"><strong>Setup status:</strong> The YouTube integration is being configured and tested. Scheduled publication must remain disabled until authorization, data handling and channel checks are complete.</p>
+<h2>Policies and contact</h2>
+<p>Read the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a> before authorizing the application. For questions, contact <a href="mailto:souravpersonal1899@gmail.com">souravpersonal1899@gmail.com</a>.</p>
+<p>This tool is not affiliated with or endorsed by YouTube, Google or GitHub.</p>
+</div></main>
+<footer><div class="bar"><span>GolpoPot Bangla Automation · Independent channel-owner tool</span><nav aria-label="Footer navigation"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="mailto:souravpersonal1899@gmail.com">Contact</a></nav></div></footer>
+</body>
+</html>
